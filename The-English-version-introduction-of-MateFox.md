@@ -1,5 +1,6 @@
-# MateFox - Network Accelerator   https://matefox.net
- 
+# MateFox - Network Accelerator
+# Deepseek - Network Accelerator 
+# Website https://matefox.net
 MateFox is a comprehensive network accelerator designed to enhance internet speed and stability while protecting user privacy. Below are its key features and functionalities:
 
 ## Key Features
