@@ -1,4 +1,4 @@
-# MateFox - 网络加速器
+# MateFox - 网络加速器  https://matefox.net
 
 MateFox 是一款功能全面的网络加速器，旨在提升网络连接速度和稳定性，同时保护用户隐私。以下是其主要特点和功能：
 
