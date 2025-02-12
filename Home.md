@@ -1,5 +1,5 @@
-# MateFox - Deepseek加速器 | 回国加速器   
-
+# MateFox - 回国加速器   
+# Deepseek 海外网络加速访问
 # 官方网址：https://matefox.net
 
 MateFox 是一款功能全面的网络加速器，旨在提升网络连接速度和稳定性，同时保护用户隐私。以下是其主要特点和功能：
